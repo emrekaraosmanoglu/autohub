@@ -47,14 +47,18 @@ Akış: ana sayfada her markadan tek logo gösterilir. Markaya tıklayınca mode
 
 ## Veri
 - Araç verileri örnek amaçlıdır ve `data.json` dosyasındadır. Projede popüler modeller seçilmiştir; yeni araç eklemek için `data.json` dosyasına bir satır eklemek ve marka logosunu `img/logos/<marka>.png` olarak koymak yeterlidir.
-- Golf 7 ve Passat B8 motor gücü ve hacimleri Volkswagen kaynaklarıyla doğrulandı. Diğer markaların motor verileri katalog sitelerinden ve genel bilgiden alındı, kesin değildir. Fiyatlar örnektir.
+- Motor gücü, motor hacmi, tüketim ve fiyat değerleri gerçeğe yakın örnek verilerdir, kesin değildir. Katalog sitelerinden (ör. auto-data.net) ve yapay zekâ yardımıyla derlenmiştir; Golf 7 ve Passat B8 değerleri Volkswagen kaynaklarıyla da karşılaştırılmıştır.
 - Yakıt tüketimi değerleri (şehir içi, şehir dışı, karma) katalog sitelerinden alındı (NEDC, manuel vites). Başında `~` olan değerler yaklaşıktır.
 
 ## Logolar
-Marka logoları internetten alınmıştır; tescilli marka işaretleridir ve yalnızca bu öğrenci projesinde tanıtım amacıyla kullanılmıştır. Kaynak: (logoları nereden indirdiğini buraya yaz).
+Marka logolarını kendim buldum ve siteye ekledim. Logolar [PNGWing](https://www.pngwing.com) ve [Wikipedia](https://www.wikipedia.org) üzerinden alınmıştır. Logolar ilgili markaların tescilli işaretleridir ve yalnızca bu öğrenci projesinde tanıtım amacıyla kullanılmıştır.
 
 ## Yapay zekâ beyanı
-Projenin iskeleti, kod taslağı, araç verilerinin derlenmesi ve bu README Claude (Anthropic) ile birlikte hazırlandı. (Buraya kendi yaptığın değişiklikleri, test ettiğin cihazları ve kodu nasıl incelediğini yaz.)
+Proje fikri bana aittir. Araç tanıtım ve karşılaştırma sitesi konusunu, sitenin genel yapısını (marka, model ve motor akışı; iki aracı karşılaştırma; favoriler) ve görünümle ilgili kararları ben verdim. Marka logolarını kendim buldum.
+
+Geliştirme sürecinde yapay zekâ aracı Claude'dan (Anthropic) yardım aldım. Yapay zekâ işleri hızlandırmak için kullanıldı: HTML, CSS ve JavaScript kodunun taslaklarının yazılması ve düzeltilmesi, motor verilerinin araştırılıp derlenmesi. Kodun önemli bir bölümünü Claude ile birlikte yazdık. İstediğim değişiklikleri ve karşılaştığım hataları ona ileterek öneri alıp düzelttim. Siteyi tarayıcıda ve telefon görünümünde test ettim, GitHub'a yükleyip yayına aldım.
+
+Sitedeki araç verileri gerçeğe yakın örnek verilerdir ve kesin değildir (bkz. Veri bölümü).
 
 ## Ekran görüntüleri
 (Telefon ve masaüstü görünümünü gösteren ekran görüntülerini `screenshots/` klasörüne koyup buraya ekle.)
