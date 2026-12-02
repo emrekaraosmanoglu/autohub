@@ -1,50 +1,60 @@
 # AutoHub – Araç Tanıtım ve Karşılaştırma Platformu
 
-- Canlı site: (yayın adresini buraya yaz)
-- GitHub deposu: (depo bağlantısını buraya yaz)
+- Canlı site: https://emrekaraosmanoglu.github.io/autohub/
+- GitHub deposu: https://github.com/emrekaraosmanoglu/autohub
 
 Hazırlayan: Mustafa Emre Karaosmanoğlu
 
 ## Amaç
-Araçları listeleyip detaylarını gösteren, marka/model/yakıt filtresi, iki araç karşılaştırma ve favorilere ekleme sunan çok sayfalı statik site. Yalnızca HTML, CSS ve JavaScript kullanıldı.
+Araçların teknik özelliklerini görmek ve iki aracı yan yana karşılaştırmak için hazırlanmış çok sayfalı, duyarlı bir statik web sitesidir. Yalnızca HTML, CSS ve JavaScript kullanıldı; çerçeve ve kütüphane yoktur.
+
+Akış: ana sayfada her markadan tek logo gösterilir. Markaya tıklayınca modeller, modele tıklayınca yakıt ve motor seçenekleri açılır. Seçilen iki araç sayfanın altındaki karşılaştırma şeridinde toplanır ve karşılaştırma sayfasında yan yana gösterilir. Araçlar favorilere eklenebilir.
 
 ## Sayfalar
 - `index.html`: marka listesi (her markadan tek logo), marka arama ve yakıt filtresi
 - `modeller.html?brand=`: seçilen markanın modelleri, model/yakıt filtresi, arama ve fiyat/güce göre sıralama
-- `arac.html?id=`: model sayfası, yakıt ve motor seçimi, favori ve karşılaştırma
+- `arac.html?id=`: model sayfası, yakıt ve motor seçimi, favori ve karşılaştırma düğmeleri
 - `karsilastir.html`: iki araç yan yana, avantajlı değerler ✓ ile işaretli
 - `favoriler.html`: favori araçlar
 - `iletisim.html`: doğrulamalı iletişim formu
 
 ## Gereksinimler hangi dosyada
-| Gereksinim | Dosya |
+| Gereksinim | Dosya ve satır |
 |---|---|
-| 6 sayfa, ortak menü, anlamsal etiketler, meta viewport, alt metin | tüm `.html` dosyaları, görsel alt metni `js/app.js` içindeki `thumb()` |
-| Doğrulama nitelikli form (required, type="email", minlength) | `iletisim.html` |
-| Harici tek CSS, Flexbox, Grid, :root değişkenleri | `css/style.css` (`.site-header`/`nav` Flexbox, `.grid` ve `.filters` Grid) |
-| İki kırılma noktası (1023px, 639px), mobil menü | `css/style.css` (en sonda `@media`), `initShell()` |
-| transition, :hover, :focus-visible | `css/style.css` |
-| addEventListener (click, input, change, submit) | `js/app.js` |
-| createElement ile dinamik öğeler, filtre/arama | `card()`, `initList()` |
-| classList ile menü ve koyu mod | `initShell()` |
-| fetch + async/await, yükleniyor ve hata durumu | `load()` |
-| localStorage (favoriler, karşılaştırma, tema, form taslağı) | `toggle()`, `initShell()`, `initContact()` |
-| JS form doğrulaması, preventDefault, alan yanı hata | `initContact()` |
-| textContent kullanımı, API anahtarı yok | `js/app.js` (innerHTML hiç kullanılmadı) |
+| 6 sayfa ve ortak menü | `index.html`, `modeller.html`, `arac.html`, `karsilastir.html`, `favoriler.html`, `iletisim.html`; menü her sayfada aynı, `index.html` 15. satır |
+| Anlamlı etiketler | `index.html`: header 12, nav 15, main 20, section 21, footer 25. satır; `<article>` kartları: `js/app.js`, 117. satır |
+| Meta viewport | tüm `.html` dosyalarında, `index.html` 5. satır |
+| Doğrulama nitelikli form | `iletisim.html`: `required` ve `minlength` 23. satır, `type="email"` 24. satır |
+| Görsellerde alt metin | `js/app.js`, 105. satır (`thumb()`) |
+| Tek harici stil dosyası | `css/style.css`; bağlantı `index.html`, 9. satır |
+| Flexbox ve CSS Grid | Flexbox: `css/style.css`, 7. satır; Grid: 28. satır |
+| İki kırılma noktalı medya sorgusu | `css/style.css`, 57. satır (tablet) ve 58. satır (telefon) |
+| Mobilde açılıp kapanan menü | CSS: `css/style.css`, 60 ve 62. satır; JS: `js/app.js`, 366. satır |
+| CSS değişkenleri (:root) | `css/style.css`, 1. satır |
+| transition, :hover, :focus | `css/style.css`: transition 11. satır, :hover 14. satır, :focus-visible 18. satır |
+| Harici .js dosyası, satır içi olay yok | `js/app.js`; bağlantı `index.html`, 26. satır; HTML'de `onclick` vb. kullanılmadı |
+| addEventListener ile en az 3 olay | click 57. satır, input 196. satır, change 197. satır, submit 346. satır (`js/app.js`) |
+| createElement ile dinamik öğeler | `js/app.js`, 3. satır (`h()` yardımcısı); kullanım: `groupCard()`, `brandCard()`, `card()` |
+| Arama ve filtreleme | `js/app.js`: marka listesi 189. satır, model listesi 216. satır |
+| classList ile görünüm değiştirme | `js/app.js`: menü 366. satır, form hatası 352. satır, karşılaştırma şeridi 80. satır |
+| fetch ve async/await | `js/app.js`, 25. satır (`load()`); veri: `data.json` |
+| Yükleniyor ve hata durumu | `js/app.js`: yükleniyor 23. satır, hata 33. satır |
+| localStorage | `js/app.js`: yardımcı 9. satır; favoriler ve karşılaştırma 62. satır; tema 374. satır; form taslağı 338. satır |
+| Form doğrulama | `js/app.js`, `initContact()` 331. satır; preventDefault 347. satır; alan yanı hata mesajı 351. satır; başarı mesajı 356. satır |
+| textContent kullanımı, innerHTML yok | `js/app.js`, 5. satır (`h()`); dosyada `innerHTML` geçmez |
+| API anahtarı | Kullanılmadı; veri yerel `data.json` dosyasından okunur |
+| Klasör yapısı | `css/`, `js/`, `img/logos/`; kök dizinde HTML dosyaları ve `data.json` |
 
 ## Veri
-`data.json` içindeki örnek araç verisi (anahtarsız, yerel). Yerelde VS Code Live Server ile aç.
+- Araç verileri örnek amaçlıdır ve `data.json` dosyasındadır. Projede popüler modeller seçilmiştir; yeni araç eklemek için `data.json` dosyasına bir satır eklemek ve marka logosunu `img/logos/<marka>.png` olarak koymak yeterlidir.
+- Golf 7 ve Passat B8 motor gücü ve hacimleri Volkswagen kaynaklarıyla doğrulandı. Diğer markaların motor verileri katalog sitelerinden ve genel bilgiden alındı, kesin değildir. Fiyatlar örnektir.
+- Yakıt tüketimi değerleri (şehir içi, şehir dışı, karma) katalog sitelerinden alındı (NEDC, manuel vites). Başında `~` olan değerler yaklaşıktır.
+
+## Logolar
+Marka logoları internetten alınmıştır; tescilli marka işaretleridir ve yalnızca bu öğrenci projesinde tanıtım amacıyla kullanılmıştır. Kaynak: (logoları nereden indirdiğini buraya yaz).
 
 ## Yapay zekâ beyanı
-Proje iskeleti ve kodun ilk taslağı Claude (Anthropic) ile birlikte hazırlandı; kodu inceleyip kendim test ettim. (Burada kendi değişikliklerini de yaz.)
+Projenin iskeleti, kod taslağı, araç verilerinin derlenmesi ve bu README Claude (Anthropic) ile birlikte hazırlandı. (Buraya kendi yaptığın değişiklikleri, test ettiğin cihazları ve kodu nasıl incelediğini yaz.)
 
 ## Ekran görüntüleri
-(Telefon ve masaüstü ekran görüntülerini buraya ekle.)
-
-## Görseller ve teknik veriler
-- Kartlarda ve model sayfasında marka logosu gösterilir: önce `img/logos/<marka>.png`, yoksa `img/logos/<marka>.svg`. Şu an klasörde basit marka rozetleri vardır; resmî logoları aynı adla koyunca onlar kullanılır. Logoların kaynağını buraya yaz: (kaynak).
-- Golf 7 ve Passat B8 motor gücü ve hacim değerleri Volkswagen'in basın ve ürün sayfalarından doğrulandı. Fiyatlar örnektir.
-- Yakıt tüketimi `consumption` alanında şehir içi, şehir dışı ve karma olarak tutulur; bilinmeyenler "—" görünür.
-- Yakıt tüketimi değerleri auto-data.net gibi katalog sitelerinden alındı (NEDC, manuel vites). Başında ~ olan değerler yaklaşıktır, kesin kaynak bulunamadı.
-- Projede örnek olarak seçilmiş popüler modeller vardır; yeni araç eklemek için `data.json` dosyasına bir satır eklemek ve marka logosunu `img/logos/<marka>.png` olarak koymak yeterlidir.
-- Karşılaştırma şeridi: seçilen iki araç sayfanın altında görünür (`renderTray()` in `js/app.js`, stil `.tray` in `css/style.css`); seçim `localStorage`'da saklanır.
+(Telefon ve masaüstü görünümünü gösteren ekran görüntülerini `screenshots/` klasörüne koyup buraya ekle.)
