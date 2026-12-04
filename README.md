@@ -51,14 +51,74 @@ Akış: ana sayfada her markadan tek logo gösterilir. Markaya tıklayınca mode
 - Yakıt tüketimi değerleri (şehir içi, şehir dışı, karma) katalog sitelerinden alındı (NEDC, manuel vites). Başında `~` olan değerler yaklaşıktır.
 
 ## Logolar
-Marka logolarını kendim buldum ve siteye ekledim. Logolar [PNGWing](https://www.pngwing.com) ve [Wikipedia](https://www.wikipedia.org) üzerinden alınmıştır. Logolar ilgili markaların tescilli işaretleridir ve yalnızca bu öğrenci projesinde tanıtım amacıyla kullanılmıştır.
+Marka logolarını kendim buldum ve siteye ekledim. Logolar [PNGWing](https://www.pngwing.com) ve [Wikipedia](https://www.wikipedia.org) üzerinden alınmıştır. Logolar ilgili markaların tescilli işaretleridir ve yalnızca bu öğrenci projesinde tanıtım amacıyla kullanılmıştır. Logoların arka planını temizleme ve aynı boyuta getirme işinde yapay zekâdan yardım aldım.
 
 ## Yapay zekâ beyanı
 Proje fikri bana aittir. Araç tanıtım ve karşılaştırma sitesi konusunu, sitenin genel yapısını (marka, model ve motor akışı; iki aracı karşılaştırma; favoriler) ve görünümle ilgili kararları ben verdim. Marka logolarını kendim buldum.
 
-Geliştirme sürecinde yapay zekâ aracı Claude'dan (Anthropic) yardım aldım. Yapay zekâ işleri hızlandırmak için kullanıldı: HTML, CSS ve JavaScript kodunun taslaklarının yazılması ve düzeltilmesi, motor verilerinin araştırılıp derlenmesi. Kodun önemli bir bölümünü Claude ile birlikte yazdık. İstediğim değişiklikleri ve karşılaştığım hataları ona ileterek öneri alıp düzelttim. Siteyi tarayıcıda ve telefon görünümünde test ettim, GitHub'a yükleyip yayına aldım.
+Geliştirme sürecinde yapay zekâ aracı Claude'dan (Anthropic) yardım aldım. Yapay zekâ işleri hızlandırmak için kullanıldı: HTML, CSS ve JavaScript kodunun taslaklarının yazılması ve düzeltilmesi, motor verilerinin araştırılıp derlenmesi, logoların düzenlenmesi ve bu README'nin hazırlanması. Kodun önemli bir bölümünü Claude ile birlikte yazdık. İstediğim değişiklikleri ve karşılaştığım hataları ona ileterek düzelttirdim. Siteyi tarayıcıda ve telefon görünümünde test ettim, GitHub'a yükleyip yayına aldım.
 
 Sitedeki araç verileri gerçeğe yakın örnek verilerdir ve kesin değildir (bkz. Veri bölümü).
 
 ## Ekran görüntüleri
-(Telefon ve masaüstü görünümünü gösteren ekran görüntülerini `screenshots/` klasörüne koyup buraya ekle.)
+Tüm görüntüler canlı siteden alınmıştır: https://emrekaraosmanoglu.github.io/autohub/
+
+### Masaüstü
+
+**Ana sayfa (marka listesi, koyu mod)**
+
+<img src="screenshots/ana-sayfa-masaustu.png" alt="Ana sayfa (marka listesi, koyu mod), masaüstü" width="700">
+
+**Ana sayfa (açık mod)**
+
+<img src="screenshots/ana-sayfa-masaustu-acik.png" alt="Ana sayfa (açık mod), masaüstü" width="700">
+
+**Marka sayfası (modeller)**
+
+<img src="screenshots/marka-modeller-masaustu.png" alt="Marka sayfası (modeller), masaüstü" width="700">
+
+**Model sayfası (motor seçimi)**
+
+<img src="screenshots/model-detay-masaustu.png" alt="Model sayfası (motor seçimi), masaüstü" width="700">
+
+**Karşılaştırma**
+
+<img src="screenshots/karsilastirma-masaustu.png" alt="Karşılaştırma, masaüstü" width="700">
+
+**Favoriler**
+
+<img src="screenshots/favoriler-masaustu.png" alt="Favoriler, masaüstü" width="700">
+
+**İletişim formu**
+
+<img src="screenshots/iletisim-masaustu.png" alt="İletişim formu, masaüstü" width="700">
+
+### Telefon
+
+**Ana sayfa (marka listesi, koyu mod)**
+
+<img src="screenshots/ana-sayfa-telefon.png" alt="Ana sayfa (marka listesi, koyu mod), telefon" width="240">
+
+**Ana sayfa (açık mod)**
+
+<img src="screenshots/ana-sayfa-telefon-acik.png" alt="Ana sayfa (açık mod), telefon" width="240">
+
+**Marka sayfası (modeller)**
+
+<img src="screenshots/marka-modeller-telefon.png" alt="Marka sayfası (modeller), telefon" width="240">
+
+**Model sayfası (motor seçimi)**
+
+<img src="screenshots/model-detay-telefon.png" alt="Model sayfası (motor seçimi), telefon" width="240">
+
+**Karşılaştırma**
+
+<img src="screenshots/karsilastirma-telefon.png" alt="Karşılaştırma, telefon" width="240">
+
+**Favoriler**
+
+<img src="screenshots/favoriler-telefon.png" alt="Favoriler, telefon" width="240">
+
+**İletişim formu**
+
+<img src="screenshots/iletisim-telefon.png" alt="İletişim formu, telefon" width="240">
