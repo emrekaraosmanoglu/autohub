@@ -22,7 +22,7 @@ Akış: ana sayfada her markadan tek logo gösterilir. Markaya tıklayınca mode
 | Gereksinim | Dosya ve satır |
 |---|---|
 | 6 sayfa ve ortak menü | `index.html`, `modeller.html`, `arac.html`, `karsilastir.html`, `favoriler.html`, `iletisim.html`; menü her sayfada aynı, `index.html` 15. satır |
-| Anlamlı etiketler | `index.html`: header 12, nav 15, main 20, section 21, footer 25. satır; `<article>` kartları: `js/app.js`, 117. satır |
+| Anlamlı etiketler | `index.html`: header 12, nav 15, main 20, section 21, footer 25. satır; `iletisim.html`: article 21. satır; `<article>` kartları: `js/app.js`, 117. satır |
 | Meta viewport | tüm `.html` dosyalarında, `index.html` 5. satır |
 | Doğrulama nitelikli form | `iletisim.html`: `required` ve `minlength` 23. satır, `type="email"` 24. satır |
 | Görsellerde alt metin | `js/app.js`, 105. satır (`thumb()`) |
@@ -44,6 +44,12 @@ Akış: ana sayfada her markadan tek logo gösterilir. Markaya tıklayınca mode
 | textContent kullanımı, innerHTML yok | `js/app.js`, 5. satır (`h()`); dosyada `innerHTML` geçmez |
 | API anahtarı | Kullanılmadı; veri yerel `data.json` dosyasından okunur |
 | Klasör yapısı | `css/`, `js/`, `img/logos/`; kök dizinde HTML dosyaları ve `data.json` |
+
+## Kullanılan API ve veri kaynağı
+Harici bir API kullanılmadı, bu yüzden API anahtarı da yoktur. Araç verisi projedeki `data.json` dosyasından `fetch` ile okunur (`js/app.js`, `load()` fonksiyonu). Veri yüklenirken ekranda "yükleniyor", yüklenemezse hata mesajı gösterilir.
+
+## Yerelde çalıştırma
+Siteyi yerelde çalıştırmak için klasörü VS Code'da açıp **Live Server** eklentisiyle `index.html` dosyasını başlatın. `fetch` ile `data.json` okunduğu için dosyayı çift tıklayarak açmak veriyi yüklemeyebilir. Canlı sürüm GitHub Pages üzerinde sorunsuz çalışır.
 
 ## Veri
 - Araç verileri örnek amaçlıdır ve `data.json` dosyasındadır. Projede popüler modeller seçilmiştir; yeni araç eklemek için `data.json` dosyasına bir satır eklemek ve marka logosunu `img/logos/<marka>.png` olarak koymak yeterlidir.
