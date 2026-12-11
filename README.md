@@ -31,7 +31,7 @@ Akış: ana sayfada her markadan tek logo gösterilir. Markaya tıklayınca mode
 | İki kırılma noktalı medya sorgusu | `css/style.css`, 57. satır (tablet) ve 58. satır (telefon) |
 | Mobilde açılıp kapanan menü | CSS: `css/style.css`, 60 ve 62. satır; JS: `js/app.js`, 366. satır |
 | CSS değişkenleri (:root) | `css/style.css`, 1. satır |
-| transition, :hover, :focus | `css/style.css`: transition 11. satır, :hover 14. satır, :focus-visible 18. satır |
+| transition, :hover, :focus | `css/style.css`: transition 11. satır, :hover 14. satır, :focus 26. satır (input, select, textarea), :focus-visible 18. satır |
 | Harici .js dosyası, satır içi olay yok | `js/app.js`; bağlantı `index.html`, 26. satır; HTML'de `onclick` vb. kullanılmadı |
 | addEventListener ile en az 3 olay | click 57. satır, input 196. satır, change 197. satır, submit 346. satır (`js/app.js`) |
 | createElement ile dinamik öğeler | `js/app.js`, 3. satır (`h()` yardımcısı); kullanım: `groupCard()`, `brandCard()`, `card()` |
