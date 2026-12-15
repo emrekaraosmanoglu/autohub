@@ -1,0 +1,16 @@
+AUTOHUB - NASIL ACILIR?
+
+1) Canli site (onerilen):
+   https://emrekaraosmanoglu.github.io/autohub/
+   Bu klasordeki "0-CANLI-SITE.url" dosyasina cift tiklayinca da canli site acilir.
+
+2) Dosyalardan acmak icin:
+   - Zip dosyasini ONCE "Tumunu ayikla" ile bir klasore cikarin, sonra index.html dosyasini acin.
+   - Zip'in icinden dogrudan acilirsa css/ ve js/ klasorleri yuklenmez, sayfa bozuk gorunur.
+   - Cikarilmis klasorde bile index.html'e cift tiklarsaniz arac verisi (data.json)
+     tarayici guvenligi nedeniyle yuklenmeyebilir. Bu durumda sayfada canli site adresi gosterilir.
+   - Yerelde calistirmak icin: klasoru VS Code'da acip "Live Server" eklentisi ile index.html'i baslatin.
+
+3) Projenin amaci, dosya yapisi ve gereksinimlerin hangi satirda karsilandigi README.md dosyasindadir.
+
+Mustafa Emre Karaosmanoglu - CEN303 Final Projesi
