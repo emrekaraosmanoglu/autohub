@@ -30,7 +30,7 @@ async function load(box) {
     return true;
   } catch (err) {
     box.className += ' error';
-    box.textContent = 'Araçlar yüklenemedi. Siteyi Live Server ile aç veya sayfayı yenile.';
+    box.textContent = 'Araçlar yüklenemedi. Siteyi Live Server ile aç veya sayfayı yenile.'; fileModeNotice(box);
     return false;
   }
 }
@@ -386,3 +386,13 @@ function initShell() {
 initShell();
 const pages = { list: initList, models: initModels, detail: initDetail, compare: initCompare, favs: initFavs, contact: initContact };
 pages[document.body.dataset.page]();
+
+// Sayfa zip içinden çift tıklanarak (file://) açıldığında canlı site adresini gösterir.
+function fileModeNotice(box) {
+  if (location.protocol !== 'file:') return;
+  const liveUrl = 'https://emrekaraosmanoglu.github.io/autohub/';
+  box.textContent = 'Bu sayfa dosya olarak açıldığı için araç verisi yüklenemiyor. Siteyi canlı adresten açın: ';
+  const link = h('a', '', liveUrl);
+  link.href = liveUrl;
+  box.append(link);
+}

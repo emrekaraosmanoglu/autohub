@@ -74,3 +74,4 @@ nav.open{display:flex}
 .tray .btn[disabled]{opacity:.5;cursor:not-allowed}
 body.has-tray{padding-bottom:6rem}
 @media (max-width:639px){body.has-tray{padding-bottom:11rem}}
+.error a{color:inherit;font-weight:700;word-break:break-all}
