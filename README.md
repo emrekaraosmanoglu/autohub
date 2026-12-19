@@ -60,9 +60,9 @@ Siteyi yerelde çalıştırmak için klasörü VS Code'da açıp **Live Server**
 Marka logolarını kendim buldum ve siteye ekledim. Logolar [PNGWing](https://www.pngwing.com) ve [Wikipedia](https://www.wikipedia.org) üzerinden alınmıştır. Logolar ilgili markaların tescilli işaretleridir ve yalnızca bu öğrenci projesinde tanıtım amacıyla kullanılmıştır. Logoların arka planını temizleme ve aynı boyuta getirme işinde yapay zekâdan yardım aldım.
 
 ## Yapay zekâ beyanı
-Proje fikri bana aittir. Araç tanıtım ve karşılaştırma sitesi konusunu, sitenin genel yapısını (marka, model ve motor akışı; iki aracı karşılaştırma; favoriler) ve görünümle ilgili kararları ben verdim. Marka logolarını kendim buldum.
+Proje fikri bana aittir. Araç tanıtım ve karşılaştırma sitesi konusunu, sitenin genel yapısını (marka, model ve motor akışı; iki aracı karşılaştırma; favoriler) ve görünümle ilgili kararları ben verdim.
 
-Geliştirme sürecinde yapay zekâ aracı Claude'dan (Anthropic) yardım aldım. Yapay zekâ işleri hızlandırmak için kullanıldı: HTML, CSS ve JavaScript kodunun taslaklarının yazılması ve düzeltilmesi, motor verilerinin araştırılıp derlenmesi, logoların düzenlenmesi ve bu README'nin hazırlanması. Kodun önemli bir bölümünü Claude ile birlikte yazdık. İstediğim değişiklikleri ve karşılaştığım hataları ona ileterek düzelttirdim. Siteyi tarayıcıda ve telefon görünümünde test ettim, GitHub'a yükleyip yayına aldım.
+Geliştirme sürecinde yapay zekâ aracı Claude'dan (Anthropic) yardım aldım. Yapay zekâ işleri hızlandırmak için kullanıldı: HTML, CSS ve JavaScript kodunun taslaklarının yazılması ve düzeltilmesi, motor verilerinin araştırılıp derlenmesi ve logoların düzenlenmesi. Kodun önemli bir bölümünü Claude ile birlikte yazdık. İstediğim değişiklikleri ve karşılaştığım hataları ona ileterek düzelttirdim. Siteyi tarayıcıda ve telefon görünümünde test ettim, GitHub'a yükleyip yayına aldım.
 
 Sitedeki araç verileri gerçeğe yakın örnek verilerdir ve kesin değildir (bkz. Veri bölümü).
 
@@ -128,3 +128,9 @@ Tüm görüntüler canlı siteden alınmıştır: https://emrekaraosmanoglu.gith
 **İletişim formu**
 
 <img src="screenshots/iletisim-telefon.png" alt="İletişim formu, telefon" width="240">
+
+## Kaynaklar
+- Araç teknik verileri: [auto-data.net](https://www.auto-data.net) ve benzeri katalog siteleri (yapay zekâ yardımıyla derlenmiştir, örnek veridir).
+- Marka logoları: [PNGWing](https://www.pngwing.com) ve [Wikipedia](https://www.wikipedia.org).
+- Yazı tipi: [Barlow Semi Condensed](https://fonts.google.com/specimen/Barlow+Semi+Condensed), Google Fonts.
+- Hazır şablon ya da eğitim videosu kullanılmadı. Kodun taslakları Claude (Anthropic) ile birlikte yazıldı, ayrıntısı "Yapay zekâ beyanı" bölümündedir.
